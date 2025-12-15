@@ -1,0 +1,8 @@
+{
+  "openai_api_key": "",
+  "language_settings": {
+    "source_language": "zh",
+    "target_language": "ja"
+  },
+  "whisper_model": "base"
+}
